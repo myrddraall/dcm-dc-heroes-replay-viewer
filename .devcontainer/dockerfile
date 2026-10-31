@@ -7,8 +7,7 @@ FROM ghcr.io/cpdevtools/dcm-images-devcontainers/angular-dotnet-edge-dc-image:ne
 # .data/ms-playwright). Debian 11's security updates moved to archive.debian.org when its LTS ended
 # (August 2026).
 USER root
-RUN sed -i 's#^deb http://deb.debian.org/debian-security bullseye-security#deb http://archive.debian.org/debian-security bullseye-security#' /etc/apt/sources.list \
- && apt-get -o Acquire::Check-Valid-Until=false update \
+RUN apt-get update \
  && npx -y playwright@1.56.1 install-deps chromium \
  && rm -rf /var/lib/apt/lists/*
 
