@@ -36,6 +36,10 @@
             "repository": "https://github.com/myrddraall/heroes-maps.git"
         },
         {
+            "name": "heroes-assets",
+            "path": "../repos/heroes-assets"
+        },
+        {
             "name": "=== Workspaces ===",
             "path": "."
         },
