@@ -37,7 +37,8 @@
         },
         {
             "name": "heroes-assets",
-            "path": "../repos/heroes-assets"
+            "path": "../repos/heroes-assets",
+            "repository": "https://github.com/myrddraall/heroes-assets.git"
         },
         {
             "name": "=== Workspaces ===",
@@ -46,6 +47,9 @@
         {
             "name": "=== Dev Container Settings ===",
             "path": "../.devcontainer"
+        },
+        {
+            "path": "../repos/ai-skills"
         }
     ],
     "settings": {
